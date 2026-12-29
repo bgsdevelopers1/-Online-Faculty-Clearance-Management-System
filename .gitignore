@@ -1,0 +1,15 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Root package managers only (keep vendors/ and assets/vendor/ tracked!)
+/vendor/
+/node_modules/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
